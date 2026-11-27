@@ -1,0 +1,1115 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="ja"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;ROOKIE × SCRAP | 新世代の体験型ツーリズム共創構想&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@300;400;500;600&amp;family=Noto+Sans+JP:wght@300;400;500;700&amp;family=Noto+Serif+JP:wght@400;600;700&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--bg-paper: #F6F5F0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--bg-card: #FFFFFF;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--bg-dark: #141413;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--text-primary: #181817;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--text-secondary: #52514E;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--text-muted: #82807A;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--accent-vermilion: #D9381E;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--accent-forest: #1E3A2F;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--border-hairline: rgba(24, 24, 23, 0.12);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--font-serif-jp: 'Noto Serif JP', serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--font-sans-jp: 'Noto Sans JP', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--font-serif-en: 'Cormorant Garamond', serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--font-sans-en: 'Inter', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>* {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>html {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>scroll-behavior: smooth;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-color: var(--bg-paper);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text-primary);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-sans-jp);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.8;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>-webkit-font-smoothing: antialiased;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-image: radial-gradient(rgba(24, 24, 23, 0.04) 1px, transparent 0);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-size: 28px 28px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow-x: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Language Toggle Logic */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body[data-lang="ja"] .lang-en-only { display: none !important; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body[data-lang="en"] .lang-ja-only { display: none !important; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Navigation */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>header {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>right: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 100;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(246, 245, 240, 0.88);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>backdrop-filter: blur(12px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>-webkit-backdrop-filter: blur(12px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-bottom: 1px solid var(--border-hairline);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 1rem 5vw;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.brand-lockup {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-sans-en);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.14em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.85rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.brand-lockup .cross {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--accent-vermilion);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 400;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-right {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-links {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 1.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>list-style: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.08em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-links a {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text-secondary);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: color 0.25s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav-links a:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--accent-vermilion);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.lang-switch {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--border-hairline);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--bg-card);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.lang-switch button {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: transparent;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 0.35rem 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-sans-en);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.72rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.08em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text-secondary);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: all 0.2s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.lang-switch button.active {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--bg-dark);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #FFFFFF;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Container */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.container {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 1160px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 0 5vw;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Hero Section */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 94vh;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding-top: 6rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding-bottom: 4rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-bottom: 1px solid var(--border-hairline);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Topographic Decorative SVG */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.topo-bg {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>right: -8%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>top: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(-50%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 680px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 680px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0.14;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-inner {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: 1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 880px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.eyebrow {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-sans-en);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.2em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--accent-vermilion);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 1.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.eyebrow::before {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>content: "";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 1px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--accent-vermilion);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero h1 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-serif-jp);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: clamp(2rem, 4.4vw, 3.35rem);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.38;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.03em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text-primary);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-en-sub {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-serif-en);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: clamp(1.25rem, 2.2vw, 1.65rem);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-style: italic;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--accent-forest);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.45;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 2.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-formula {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--bg-card);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--border-hairline);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-left: 3px solid var(--accent-vermilion);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 1rem 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-serif-jp);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.05rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.04em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-desc {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.02rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text-secondary);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 720px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.95;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 2.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero-actions {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-primary {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--bg-dark);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #FFFFFF;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 1rem 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.88rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.1em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: background 0.25s ease, transform 0.2s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-primary:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--accent-vermilion);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(-2px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-secondary {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: transparent;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text-primary);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--border-hairline);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 1rem 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.88rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.08em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: border-color 0.25s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-secondary:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-color: var(--text-primary);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Section Base */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>section {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 6.5rem 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-bottom: 1px solid var(--border-hairline);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section-header {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: 160px 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 4rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: baseline;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section-num {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-sans-en);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.78rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.18em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--accent-vermilion);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section-title {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-serif-jp);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: clamp(1.65rem, 3vw, 2.35rem);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.45;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.02em;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.section-subtitle-en {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-serif-en);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-style: italic;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text-muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 0.4rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Section 1: Data &amp; Human Warmth */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.sec1-grid {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: 1fr 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.editorial-card {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--bg-card);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--border-hairline);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 2.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card-tag {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-sans-en);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.72rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.16em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text-muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 1.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.big-stat {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-serif-en);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: clamp(3rem, 5vw, 4.25rem);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--accent-vermilion);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.big-stat span {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-serif-jp);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.35rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text-primary);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-left: 0.35rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stat-breakdown {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 1rem 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 1rem 0 1.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-top: 1px solid var(--border-hairline);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-bottom: 1px solid var(--border-hairline);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.88rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text-secondary);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stat-breakdown strong {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text-primary);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.editorial-card h3 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-serif-jp);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.35rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.5;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.editorial-card p {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text-secondary);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.96rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.9;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.source-note {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 1.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.76rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text-muted);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.quote-highlight {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 1.25rem 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--bg-paper);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-left: 2px solid var(--accent-forest);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-serif-jp);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--accent-forest);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Section 2: Beginner's Mind &amp; 3 Pillars */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.philosophy-banner {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--accent-forest);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #F6F5F0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 3.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 3rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: 1.2fr 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.philosophy-banner h3 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-serif-jp);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.65rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.5;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.philosophy-banner .en-motto {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-serif-en);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-style: italic;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: rgba(246, 245, 240, 0.75);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.philosophy-banner p {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.96rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.95;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: rgba(246, 245, 240, 0.9);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pillars-grid {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: repeat(3, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pillar-card {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--bg-card);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--border-hairline);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 2.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pillar-num {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-serif-en);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-style: italic;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--accent-vermilion);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pillar-card h4 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-serif-jp);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.15rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.5;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pillar-card p {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.92rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text-secondary);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.85;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Section 3: 3-Phase Roadmap */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.roadmap-list {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.phase-row {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--bg-card);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--border-hairline);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 2.5rem 3rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: 220px 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: start;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: border-color 0.25s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.phase-row:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-color: var(--accent-vermilion);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.phase-badge {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-sans-en);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.16em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #FFFFFF;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--bg-dark);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 0.35rem 0.85rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.phase-row:first-child .phase-badge {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--accent-vermilion);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.phase-stage {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-serif-jp);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text-muted);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.phase-content h3 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-serif-jp);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.4rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 0.85rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.phase-meta {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.85rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--accent-forest);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 0.85rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.phase-content p {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text-secondary);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.96rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.9;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.bi-directional-box {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: 1fr 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 1.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding-top: 1.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-top: 1px dashed var(--border-hairline);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.bi-item strong {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.85rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--accent-vermilion);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.05em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 0.35rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Section 4: CTA &amp; Footer */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cta-section {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--bg-dark);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #F6F5F0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-bottom: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 7rem 0 5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cta-grid {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: 1.3fr 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 4rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cta-section h2 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-serif-jp);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: clamp(1.75rem, 3.2vw, 2.5rem);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.45;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cta-section p {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: rgba(246, 245, 240, 0.78);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.95;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 2.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-vermilion {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: inline-flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: var(--accent-vermilion);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #FFFFFF;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 1.1rem 2.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.92rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.1em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: opacity 0.25s ease, transform 0.2s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn-vermilion:hover {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0.92;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: translateY(-2px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.contact-card {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid rgba(246, 245, 240, 0.16);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255, 255, 255, 0.03);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.contact-label {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-sans-en);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.72rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.18em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--accent-vermilion);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.contact-name {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-serif-jp);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.45rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 0.25rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.contact-role {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-sans-en);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.85rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: rgba(246, 245, 240, 0.65);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.contact-details {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>list-style: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.9rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: rgba(246, 245, 240, 0.85);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 0.6rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.contact-details a {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #FFFFFF;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-decoration: underline;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-underline-offset: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>footer {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding-top: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-top: 1px solid rgba(246, 245, 240, 0.12);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: var(--font-sans-en);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: rgba(246, 245, 240, 0.45);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Responsive */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 960px) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.section-header,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.sec1-grid,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.philosophy-banner,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.pillars-grid,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.phase-row,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.cta-grid,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.bi-directional-box {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>grid-template-columns: 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.nav-links {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.phase-row {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body data-lang="ja"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Header --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="brand-lockup"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span&gt;ROOKIE&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="cross"&gt;×&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span&gt;SCRAP&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="nav-right"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;ul class="nav-links"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#why-taiwan"&gt;&lt;span class="lang-ja-only"&gt;01 市場機会&lt;/span&gt;&lt;span class="lang-en-only"&gt;01 Why Taiwan&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#who-is-rookie"&gt;&lt;span class="lang-ja-only"&gt;02 ROOKIEの価値&lt;/span&gt;&lt;span class="lang-en-only"&gt;02 Who is ROOKIE&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#vision"&gt;&lt;span class="lang-ja-only"&gt;03 3段階ロードマップ&lt;/span&gt;&lt;span class="lang-en-only"&gt;03 3-Step Vision&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;li&gt;&lt;a href="#contact"&gt;&lt;span class="lang-ja-only"&gt;04 お問い合わせ&lt;/span&gt;&lt;span class="lang-en-only"&gt;04 Next Step&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="lang-switch" role="group" aria-label="Language Switch"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button type="button" id="btn-ja" class="active" onclick="setLang('ja')"&gt;JP&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button type="button" id="btn-en" onclick="setLang('en')"&gt;EN&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Hero Section --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section class="hero"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Topographic Map Vector Graphic --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;svg class="topo-bg" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;circle cx="300" cy="300" r="260" stroke="#181817" stroke-width="1" stroke-dasharray="4 6"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;path d="M120 260C160 150 320 110 420 180C520 250 490 410 380 460C270 510 140 430 110 330C100 295 110 280 120 260Z" stroke="#181817" stroke-width="1.2"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;path d="M165 270C195 185 315 155 390 210C465 265 445 385 360 420C275 455 180 395 155 320C148 295 155 285 165 270Z" stroke="#181817" stroke-width="1.2"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;path d="M210 280C230 220 310 200 360 238C410 276 395 355 340 380C285 405 220 365 205 315C200 298 205 290 210 280Z" stroke="#D9381E" stroke-width="1.5"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;line x1="300" y1="20" x2="300" y2="580" stroke="#181817" stroke-width="0.6"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;line x1="20" y1="300" x2="580" y2="300" stroke="#181817" stroke-width="0.6"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;circle cx="300" cy="300" r="5" fill="#D9381E"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/svg&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container hero-inner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="eyebrow"&gt;Strategic Partnership Proposal&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">      </span></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="lang-ja-only"&gt;謎解きを、大自然と都市のフィールドへ。&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="lang-en-only"&gt;Unleashing Real Escape Games into the Wild &amp;amp; Urban Trails.&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/h1&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="hero-en-sub"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="lang-ja-only"&gt;Unleashing Real Escape Games into the Wild &amp;amp; Urban Trails.&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="lang-en-only"&gt;謎解きを、大自然と都市のフィールドへ。&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="hero-formula"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="lang-ja-only"&gt;オリエンテーリング × グランピングリゾート ＝ 新世代の体験型ツーリズム&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="lang-en-only"&gt;Orienteering × Glamping Resort = A New Category of Experiential Tourism&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="hero-desc"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="lang-ja-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>台湾の体験型ライフスタイルIPブランド「ROOKIE（路奇）」× 株式会社SCRAP。&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>すでに台湾国内でビジネスモデルが実証された「野外探索スポーツ × プレミアム宿泊体験」のプラットフォームに、SCRAPの圧倒的な物語と謎解きを融合。日台をつなぐ全く新しいクロスボーダー観光プロダクトを共創します。</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span class="lang-en-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Taiwanese Experiential Lifestyle IP Brand "ROOKIE" × SCRAP Co., Ltd.&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>By fusing SCRAP’s world-class storytelling and puzzle mechanics onto our proven "Outdoor Exploration × Premium Glamping Resort" platform in Taiwan, we aim to co-create an unprecedented cross-border experiential tourism ecosystem between Japan and Taiwan.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="hero-actions"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#contact" class="btn-primary"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="lang-ja-only"&gt;オンライン対話（30分）のご相談 →&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="lang-en-only"&gt;Schedule a 30-Min Discovery Call →&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#vision" class="btn-secondary"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="lang-ja-only"&gt;3段階の協業ロードマップを見る&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="lang-en-only"&gt;Explore the 3-Step Vision&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Section 1: Why Now &amp; Why Taiwan --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="why-taiwan"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="section-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="section-num"&gt;Section 01 / Market&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h2 class="section-title"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-ja-only"&gt;750万人の往来と、「人の温かさ」が創る究極のリアル体験&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-en-only"&gt;7.5 Million Cross-Border Travelers &amp;amp; The Power of Human Warmth&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="section-subtitle-en"&gt;Why Now &amp;amp; Why Taiwan&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="sec1-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Card 1: Official Tourism Data --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="editorial-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="card-tag"&gt;Cross-Border Momentum&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="big-stat"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>750&lt;span&gt;万人超 / 年&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="stat-breakdown"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;台湾 → 日本：&lt;strong&gt;年間 600万人超&lt;/strong&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;Taiwan → Japan: &lt;strong&gt;6.0M+ / yr&lt;/strong&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;日本 → 台湾：&lt;strong&gt;年間 130万人超&lt;/strong&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;Japan → Taiwan: &lt;strong&gt;1.3M+ / yr&lt;/strong&gt;&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-ja-only"&gt;「モノ消費」から「深い現地体験」へシフトする巨大市場&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-en-only"&gt;A Massive Bilateral Market Shifting from Sightseeing to Deep Immersion&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-ja-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>日台間の年間往来人数はコロナ禍前の水準を超え、延べ750万人規模へと拡大しています。リピーター率の極めて高い台湾人旅行者は「日本ならではのディープな体験」を求め、訪台する日本人旅行者は都市部だけでなく「台湾の自然やローカル文化に触れる特別な理由」を探しています。</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-en-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>Annual bilateral travel between Taiwan and Japan has surpassed 7.5 million trips. High-frequency Taiwanese travelers are actively seeking deeper, story-driven experiences in Japan, while Japanese visitors to Taiwan crave authentic local encounters beyond conventional sightseeing routes.</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="source-note"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-ja-only"&gt;※出典：台湾交通部観光署（Taiwan Tourism Administration）および日本政府観光局（JNTO）統計データに基づく&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-en-only"&gt;*Source: Taiwan Tourism Administration &amp;amp; Japan National Tourism Organization (JNTO) official statistics.&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Card 2: Human Warmth as Game Mechanic --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="editorial-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="card-tag"&gt;Cultural Game Mechanic&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-ja-only"&gt;「台湾で最も美しい風景は『人』である」をゲームのギミックへ昇華する&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-en-only"&gt;Turning "Taiwan’s Best Scenery Is Its People" into a Live Game Mechanic&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-ja-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>従来の屋内型脱出ゲームは「プレイヤーと空間・装置」の対話が中心でした。しかし、SCRAPの緻密な謎解きをROOKIEの「都市・自然オリエンテーリング」と掛け合わせることで、街角の茶葉店の店主、老街の職人、キャンプ場のガイドたちが物語の鍵を握る「生きたNPC（ヒントの提供者）」となります。</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-en-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>Traditional escape rooms focus on interaction between players and physical props. By combining SCRAP’s intricate puzzle design with ROOKIE’s outdoor orienteering, local tea masters, street artisans, and camp guides become "living NPCs" who hold vital clues to the narrative.</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="quote-highlight"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-ja-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>言語の壁を越えた温かい交流そのものが謎解きのカギとなり、デジタル画面では決して再現できない「感情のハイライト」を生み出します。</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-en-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>Warm, cross-cultural human interaction becomes the key to solving the mystery—creating unforgettable emotional highlights that no digital screen can replicate.</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Section 2: Who is ROOKIE --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="who-is-rookie"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="section-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="section-num"&gt;Section 02 / Identity&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h2 class="section-title"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-ja-only"&gt;「初心者の視点（Beginner’s Mind）」で、見慣れた世界を冒険に変える&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-en-only"&gt;Re-imagining the World Through a "Beginner’s Mind"&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="section-subtitle-en"&gt;Who is ROOKIE &amp;amp; What We Bring to SCRAP&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- Brand Philosophy Banner --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="philosophy-banner"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="card-tag" style="color: rgba(246,245,240,0.65);"&gt;Core Philosophy&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-ja-only"&gt;「いつでも初めて世界を見るような好奇心で、日常を再発見する」&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-en-only"&gt;"Rediscovering the Everyday with the Curiosity of Seeing the World for the First Time"&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="en-motto"&gt;The Spirit of ROOKIE (Beginner’s Mind)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-ja-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>「ROOKIE（ルーキー＝初心者）」というブランド名には、固定観念を捨て、新鮮な眼差しで空間と向き合う哲学が込められています。この「日常の風景を未知の冒険へと変える視点」は、SCRAPが謎解きを通じて生み出す「アハ体験（ひらめきと驚きの瞬間）」と本質的に共鳴します。</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-en-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>The name "ROOKIE" embodies our core philosophy: stripping away assumptions to view familiar spaces with fresh, curious eyes. This vision of transforming everyday landscapes into thrilling adventures resonates deeply with the "Aha! moments" at the heart of SCRAP’s real escape games.</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- 3 Operational Pillars --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="pillars-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pillar-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="pillar-num"&gt;01&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;「スポーツ × 遊び」の空間動線設計と運営SOP&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;"Sport × Play" Spatial Routing &amp;amp; Crowd Control SOP&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>競技性の高い従来のオリエンテーリングを誰もが楽しめる体験へと再設計。独自の計時・チェックインシステムと動線分散SOPにより、千人規模の屋外イベントでも混雑を防ぎ、物語への没入感を維持します。</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>We transform competitive orienteering into an accessible lifestyle experience. Our proprietary timing, checkpoint tech, and crowd-routing SOPs prevent bottlenecks even in 1,000+ participant outdoor events.</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pillar-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="pillar-num"&gt;02&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;実証済みの「宿泊型文旅パッケージ」事業基盤&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;Proven "Orienteering × Glamping Resort" Business Model&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>台湾のプレミアム・グランピングリゾートとの長期提携をすでに確立。「昼は森の探索、夜は焚き火を囲む体験、1泊4食の滞在」を高単価な体験型ツーリズム商品としてパッケージ化するノウハウを有しています。</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>With established long-term partnerships across premier Taiwanese glamping resorts, we have validated how to bundle daytime trail exploration, night experiences, and all-inclusive stays into high-margin tourism products.</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pillar-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="pillar-num"&gt;03&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;台湾全土のフィールド交渉力と熱量の高いコミュニティ&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;Local Field Integration &amp;amp; Engaged B2C / B2B Communities&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>台北・台中の歴史街区や近郊トレイルの開催許認可・地域連携ネットワークを保有。さらに、ファミリー層、若年層のアウトドア愛好家、外資・テック企業のチームビルディング需要まで幅広い顧客基盤を持ちます。</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>We navigate municipal permits and local merchant collaborations across Taiwan’s cultural districts and trails, backed by an active community of families, young urban explorers, and corporate team-building clients.</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Section 3: 3-Step Vision --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="vision"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="section-header"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="section-num"&gt;Section 03 / Roadmap&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h2 class="section-title"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-ja-only"&gt;段階的かつ確かなスケールを描く3つの協業ステップ&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-en-only"&gt;A Pragmatic &amp;amp; Scalable 3-Step Collaboration Roadmap&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="section-subtitle-en"&gt;From Proof of Experience to Cross-Border Ecosystem&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="roadmap-list"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Phase 1 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="phase-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="phase-badge"&gt;Phase 01&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="phase-stage"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;概念実証（POE）&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;Proof of Experience&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="phase-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;グランピングリゾート限定「1泊2日・リアル謎解きオリエンテーリング」&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;2-Day / 1-Night "Real Escape Orienteering Camp" at Premier Glamping Resorts&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="phase-meta"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;舞台：台湾の長期提携プレミアム・グランピング施設&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;Venue: Partnered Luxury Glamping Resorts in Taiwan&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>SCRAPの既存IPまたは洗練された謎解きギミックを導入し、ROOKIEの野外探索システムと融合。昼は自然フィールドでの地図読みと暗号解読、夜はキャンプファイヤーと照明演出を活かした「大団円フィナーレ」を開催。「この限定シナリオを体験するために宿泊する」という強力な動機を創出します。</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>Integrating SCRAP’s established IP or signature puzzle mechanics with ROOKIE’s trail exploration. Daytime map navigation and cipher decoding culminate in an atmospheric campfire finale show—creating a compelling reason for guests to book stays specifically for the limited-edition story.</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Phase 2 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="phase-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="phase-badge"&gt;Phase 02&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="phase-stage"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;規模拡大 ＆ 共創&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;Scale &amp;amp; Co-Creation&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="phase-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;台湾都市周遊型オリエンテーリング大会 ＆ ローカルシナリオ共同開発&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;Taiwan Urban Mystery Orienteering &amp;amp; Localized Script Co-Creation&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="phase-meta"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;舞台：台北・台中の文化街区および都市近郊トレイル&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;Venue: Cultural Districts &amp;amp; Urban Trails in Taipei / Taichung&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>SCRAPの代名詞である「街歩き謎解き」にオリエンテーリングの競技性とチーム戦略を掛け合わせ、千人規模の都市イベントへ拡大。同時に、日台クリエイティブチームの協業により、台湾の茶文化・鉄道歴史・人の温かさを織り込んだ「台湾オリジナル外伝（DLC）」の開発体制を構築します。</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>Scaling SCRAP’s iconic street-walk mystery format into thousand-player urban orienteering festivals. Concurrently, our creative teams will co-develop localized Taiwan spin-off scripts (DLCs) weaving together tea heritage, railway history, and authentic human encounters.</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Phase 3 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="phase-row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="phase-badge"&gt;Phase 03&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="phase-stage"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;日台双方向エコシステム&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;Bilateral Ecosystem&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="phase-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;日台クロスボーダー観光連動 ＆ アウトドア運営システムの日本逆輸出&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;Bilateral Cross-Border Tourism &amp;amp; Reverse-Exporting Outdoor Ops to Japan&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-ja-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>単なるIPの輸入に留まらず、日台双方向の送客ループと、ROOKIEが培ったアウトドア運営メソッドの日本市場への還元を実現します。</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="lang-en-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>Moving beyond one-way licensing to establish a reciprocal traveler loop and bring ROOKIE’s outdoor orienteering operating system to Japan’s nature destinations.</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="bi-directional-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="bi-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;strong&gt;INBOUND / 日本ファンの台湾遠征&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="lang-ja-only"&gt;東京の本編をクリアした日本のSCRAPファンに向け、「台湾限定外伝＋グランピング宿泊ツアー」を展開。聖地巡礼型の高付加価値インバウンドを創出。&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="lang-en-only"&gt;Offering "Taiwan Exclusive DLC + Glamping Packages" for Japanese SCRAP fans who completed main chapters in Tokyo, driving high-value experiential inbound tourism.&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;div class="bi-item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;strong&gt;OUTBOUND &amp;amp; SYSTEM EXPORT / 送客とシステム輸出&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="lang-ja-only"&gt;台湾で謎解きの魅力に目覚めた顧客を日本のSCRAP常設店舗へ送客。さらにROOKIEの野外探索運営システムを日本へ逆輸出し、日本の自然公園・リゾートでの新規事業を支援。&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="lang-en-only"&gt;Channeling newly cultivated Taiwanese puzzle fans to SCRAP’s permanent venues in Japan, while exporting ROOKIE’s outdoor orienteering SOPs to help SCRAP expand into Japanese nature resorts.&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Section 4: Call to Action --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="contact" class="cta-section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cta-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="eyebrow" style="color: var(--accent-vermilion);"&gt;Next Step&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-ja-only"&gt;SCRAPの「物語の力」と、ROOKIEの「フィールドの力」でアジアに新しい体験文化を。&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-en-only"&gt;Uniting SCRAP’s Narrative Mastery with ROOKIE’s Outdoor Ecosystem.&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-ja-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>貴社が培われた世界最高峰の謎解きエンターテインメントと、私たちが台湾で築いたアウトドア・旅宿プラットフォームが交わることで、これまでにない感動体験が生まれると確信しております。&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>まずは20〜30分ほど、オンラインにてご挨拶と初期的な意見交換のお時間を頂戴できれば幸いです。</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-en-only"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>We firmly believe that combining SCRAP’s world-leading puzzle entertainment with our outdoor and resort ecosystem in Taiwan will pioneer a new category of experiential travel across Asia.&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>We warmly invite your team to a 20–30 minute online discovery call to explore Phase 1 possibilities together.</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;a href="mailto:edwardlan0323@outlook.com?subject=%E3%80%90%E5%8D%94%E6%A5%AD%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87%E3%80%91%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BESCRAP%20%C3%97%20ROOKIE" class="btn-vermilion"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-ja-only"&gt;メールでオンライン面談の日程を調整する →&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="lang-en-only"&gt;Request an Online Discovery Call via Email →&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="contact-card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="contact-label"&gt;Contact Person&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="contact-name"&gt;藍 振豪 / Edward Lan&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="contact-role"&gt;Co-founder &amp;amp; Brand Lead, ROOKIE (路奇創意行銷有限公司)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="contact-details"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; Taipei, Taiwan&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;&lt;strong&gt;Email:&lt;/strong&gt; &lt;a href="mailto:edwardlan0323@outlook.com"&gt;edwardlan0323@outlook.com&lt;/a&gt;&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;&lt;strong&gt;Focus:&lt;/strong&gt; Experiential IP, Orienteering Tourism, Cross-Border Brand Strategy&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;© 2026 ROOKIE Creative Marketing Co., Ltd. All Rights Reserved.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;Prepared exclusively for SCRAP Co., Ltd.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function setLang(lang) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.body.setAttribute('data-lang', lang);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById('btn-ja').classList.toggle('active', lang === 'ja');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById('btn-en').classList.toggle('active', lang === 'en');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
